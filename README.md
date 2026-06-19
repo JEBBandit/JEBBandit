@@ -1,18 +1,13 @@
 ## Hi there, I'm JEBBandit 👋
 
-I'm a Software Engineer (DevSecOps), mainly working with JavaScript/TypeScript and, whenever I get the chance, a bit of GO. Currently working on several side projects alongside my full-time Software Engineer role. 
+Software Engineer (DevSecOps), cyber security enthusiast, and initiator of a myriad of side projects.
 
-<!--
-**JEBBandit/JEBBandit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I primarily work with JavaScript and TypeScript, building modern web applications both in my full-time Software Engineering role and on client projects through my own consultancy.
 
-Here are some ideas to get you started:
+On the rare occasion that I have spare time, I enjoy tinkering with lower-level programming, systems development, and performance optimisation to keep those skills sharp... ish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+When I'm not at work, you'll usually find me building one of my many SaaS projects, experimenting with new technologies, or contributing to one of the far too many side projects I seem to accumulate.
+
+---
+
+Away from the screen, I enjoy attending cyber security conferences, community meetups, and industry events. You're likely to find me at Digital Plymouth, various BSides events throughout the year, and occasionally speaking at conferences or community gatherings.
