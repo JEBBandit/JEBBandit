@@ -6,7 +6,7 @@ I primarily work with JavaScript and TypeScript, building modern web application
 
 On the rare occasion that I have spare time, I enjoy tinkering with lower-level programming, systems development, and performance optimisation to keep those skills sharp... ish.
 
-When I'm not at work, you'll usually find me building one of my many SaaS projects, experimenting with new technologies, or contributing to one of the far too many side projects I seem to accumulate.
+When I'm not at work, you'll usually find me building one of my many SaaS projects, experimenting with new technologies, contributing to one of the far too many side projects I seem to accumulate or, more recently, messing around on my electric guitar 🎸.
 
 ---
 
